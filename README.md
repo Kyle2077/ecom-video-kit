@@ -5,7 +5,7 @@
 
 > **接手必读 [HANDOFF.md](HANDOFF.md)**：当前进度、待办（细节段手部质感修复）、脚本清单、踩坑记录。
 > 全部提示词见 [PROMPTS.md](PROMPTS.md)。密钥照 `secrets.example.json` 自填为 `secrets.local.json`（不入库）。
-> 仓库地址：https://github.com/Kyle2077/ecom-video-kit （以实际创建结果为准）
+> 仓库地址：https://github.com/Kyle2077/ecom-video-kit
 > 客户素材与成片不入库（.gitignore）：素材自备白底商品图即可跑通全流程。
 
 ## 1. 安装（一次性）
