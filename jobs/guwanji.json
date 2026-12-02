@@ -1,0 +1,159 @@
+{
+  "project": "guwanji_m6_flat_socket",
+  "product": "银色304不锈钢平头内六角螺栓（带螺母垫圈组件）",
+  "brand": {
+    "name": "固万基 GUWANJI",
+    "tagline": "紧固件",
+    "logo": "",
+    "bar": true
+  },
+  "font": "",
+  "provider": "minimax",
+  "canvas": {
+    "width": 1080,
+    "height": 1440,
+    "fps": 30,
+    "first_frame_size": [
+      1080,
+      1440
+    ]
+  },
+  "transition": {
+    "seconds": 0.5
+  },
+  "subtitle_style": {
+    "fontsize": 54,
+    "fontsize_emphasis": 64,
+    "color": "0x2B2B2B",
+    "color_emphasis": "0xD81E1E",
+    "y_expr": "h-text_h-0.15*h",
+    "inset": 0.5,
+    "fade": 0.25,
+    "box": true,
+    "box_alpha": 0.62,
+    "box_border": 24,
+    "line_spacing": 10
+  },
+  "endcard": {
+    "enabled": true,
+    "seconds": 3.0,
+    "text": "不锈钢紧固件  一站式采购"
+  },
+  "bgm": "",
+  "bgm_duck": {
+    "fade_in": 0.8,
+    "fade_out": 1.2,
+    "volume": 0.28
+  },
+  "exports": [
+    {
+      "name": "3x4",
+      "width": 1080,
+      "height": 1440
+    },
+    {
+      "name": "1x1",
+      "width": 1080,
+      "height": 1080
+    },
+    {
+      "name": "9x16",
+      "width": 1080,
+      "height": 1920
+    }
+  ],
+  "providers": {
+    "seedance": {
+      "key_env": "ECOM_ARK_KEY",
+      "model": "doubao-seedance-2-0-mini",
+      "resolution": "720p",
+      "fps": 24,
+      "cost_per_sec": 0.5
+    },
+    "dashscope": {
+      "key_env": "DASHSCOPE_API_KEY",
+      "model": "wan2.7-i2v",
+      "resolution": "720P",
+      "use_last_frame": true,
+      "prompt_extend": false,
+      "cost_per_sec": 0.6
+    },
+    "kling": {
+      "model": "kling-v2",
+      "mode": "std",
+      "aspect_ratio": "9:16",
+      "cost_per_sec": 0.6
+    },
+    "minimax": {
+      "key_env": "MINIMAX_API_KEY",
+      "model": "MiniMax-Hailuo-2.3",
+      "resolution": "768P",
+      "prompt_optimizer": false,
+      "cost_per_sec": 0.28,
+      "route": "official"
+    }
+  },
+  "segments": [
+    {
+      "id": "display_open",
+      "act": "展示",
+      "image": "assets/01_display_pair.jpg",
+      "seconds": 6,
+      "move": "push_in",
+      "prompt_key": "display_rotate",
+      "subtitle": "不锈钢304 平头螺栓套装",
+      "subtitle_pos": "bottom",
+      "emphasis": true
+    },
+    {
+      "id": "display_pile",
+      "act": "展示",
+      "image": "assets/03_display_sizes.jpg",
+      "seconds": 6,
+      "move": "push_in",
+      "prompt_key": "display_rotate_group",
+      "subtitle": "304不锈钢 防腐耐磨",
+      "subtitle_small": "强度高 韧性好 规格齐全",
+      "subtitle_pos": "top",
+      "emphasis": true
+    },
+    {
+      "id": "detail_hand",
+      "act": "细节",
+      "image": "assets/01_display_pair.jpg",
+      "seconds": 6,
+      "move": "detail_scan",
+      "prompt_key": "detail_hand_macro",
+      "video": "",
+      "subtitle": "精密螺纹 细节可见",
+      "subtitle_small": "内六角+十字 双驱动",
+      "subtitle_pos": "bottom",
+      "emphasis": true
+    },
+    {
+      "id": "install_driver",
+      "act": "安装",
+      "image": "out/clean/install_first_frame.png",
+      "seconds": 6,
+      "move": "pull_out",
+      "prompt_key": "install_tool",
+      "video": "",
+      "subtitle": "安装使用",
+      "subtitle_pos": "chip",
+      "emphasis": false,
+      "prompt": "白色影棚背景，拉丝铝板上预钻孔中竖直插着一颗银色不锈钢平头十字螺栓，头部尚未拧平；一把黑色电动螺丝刀从画面上方下降，批头咬合螺栓头部十字槽，启动后螺栓旋转下沉直至头部与板面齐平，电批提起离开画面；固定机位侧平视微距，纯白背景柔光，禁止画面静止，禁止只有镜头移动而物体不动"
+    },
+    {
+      "id": "install_hand",
+      "act": "安装",
+      "image": "assets/02_install_exploded.jpg",
+      "seconds": 6,
+      "move": "pull_out",
+      "prompt_key": "install_hand",
+      "video": "",
+      "subtitle": "安装使用",
+      "subtitle_pos": "chip",
+      "emphasis": false
+    }
+  ]
+}

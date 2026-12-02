@@ -1,0 +1,127 @@
+﻿{
+    "project":  "NEW_PROJECT",
+    "brand":  {
+                  "name":  "固万基 GUWANJI",
+                  "logo":  ""
+              },
+    "font":  "",
+    "provider":  "motion",
+    "canvas":  {
+                   "width":  1080,
+                   "height":  1440,
+                   "fps":  30,
+                   "first_frame_size":  [
+                                            1080,
+                                            1440
+                                        ]
+               },
+    "transition":  {
+                       "seconds":  0.5
+                   },
+    "subtitle_style":  {
+                           "fontsize":  54,
+                           "fontsize_emphasis":  64,
+                           "color":  "0x2B2B2B",
+                           "color_emphasis":  "0xD81E1E",
+                           "y_expr":  "h-text_h-0.15*h",
+                           "inset":  0.5,
+                           "fade":  0.25,
+                           "box":  true,
+                           "box_alpha":  0.62,
+                           "box_border":  24,
+                           "line_spacing":  10
+                       },
+    "endcard":  {
+                    "enabled":  true,
+                    "seconds":  3.0,
+                    "text":  "不锈钢紧固件  一站式采购"
+                },
+    "bgm":  "",
+    "bgm_duck":  {
+                     "fade_in":  0.8,
+                     "fade_out":  1.2,
+                     "volume":  0.28
+                 },
+    "exports":  [
+                    {
+                        "name":  "3x4",
+                        "width":  1080,
+                        "height":  1440
+                    },
+                    {
+                        "name":  "1x1",
+                        "width":  1080,
+                        "height":  1080
+                    },
+                    {
+                        "name":  "9x16",
+                        "width":  1080,
+                        "height":  1920
+                    }
+                ],
+    "providers":  {
+                      "seedance":  {
+                                       "key_env":  "ECOM_ARK_KEY",
+                                       "model":  "doubao-seedance-2-0-mini",
+                                       "resolution":  "720p",
+                                       "fps":  24,
+                                       "cost_per_sec":  0.5
+                                   },
+                      "dashscope":  {
+                                        "key_env":  "DASHSCOPE_API_KEY",
+                                        "model":  "wan2.7-i2v",
+                                        "resolution":  "720P",
+                                        "use_last_frame":  true,
+                                        "prompt_extend":  false,
+                                        "cost_per_sec":  0.6
+                                    },
+                      "kling":  {
+                                    "model":  "kling-v2",
+                                    "mode":  "std",
+                                    "aspect_ratio":  "9:16",
+                                    "cost_per_sec":  0.6
+                                }
+                  },
+    "segments":  [
+                     {
+                         "id":  "display_open",
+                         "act":  "展示",
+                         "image":  "assets/YOUR_IMAGE.jpg",
+                         "seconds":  6,
+                         "move":  "push_in",
+                         "subtitle":  "字幕文案 六到八字",
+                         "emphasis":  true,
+                         "prompt":  "白色背景的电商产品视频，产品静置于纯白台面上，镜头缓慢向前推进并轻微环绕，柔和影棚布光，纯白背景无杂物，画面稳定，高清商业产品视频质感"
+                     },
+                     {
+                         "id":  "detail_thread",
+                         "act":  "细节",
+                         "image":  "assets/YOUR_IMAGE.jpg",
+                         "seconds":  6,
+                         "move":  "detail_scan",
+                         "subtitle":  "字幕文案 六到八字",
+                         "emphasis":  true,
+                         "prompt":  "白色背景的电商产品视频，产品静置于纯白台面上，镜头缓慢向前推进并轻微环绕，柔和影棚布光，纯白背景无杂物，画面稳定，高清商业产品视频质感"
+                     },
+                     {
+                         "id":  "install_step",
+                         "act":  "安装",
+                         "image":  "assets/YOUR_IMAGE.jpg",
+                         "seconds":  6,
+                         "move":  "pull_out",
+                         "subtitle":  "字幕文案 六到八字",
+                         "emphasis":  true,
+                         "prompt":  "白色背景的电商产品视频，产品静置于纯白台面上，镜头缓慢向前推进并轻微环绕，柔和影棚布光，纯白背景无杂物，画面稳定，高清商业产品视频质感"
+                     },
+                     {
+                         "id":  "display_sizes",
+                         "act":  "展示",
+                         "image":  "assets/YOUR_IMAGE.jpg",
+                         "seconds":  5,
+                         "move":  "pull_out",
+                         "subtitle":  "字幕文案 六到八字",
+                         "emphasis":  true,
+                         "prompt":  "白色背景的电商产品视频，产品静置于纯白台面上，镜头缓慢向前推进并轻微环绕，柔和影棚布光，纯白背景无杂物，画面稳定，高清商业产品视频质感"
+                     }
+                 ]
+}
